@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "titulo": "Meu Ano em Oxford",
+    "subtitulo": "Romy van Dale",
+    "ano": 2024,
+    "imagem": "https://images.telegram.hr/sDL3zsvfHFvQMlvrvOSnrI6FLXgET17x5AWK02Gb8Xk/preset:s1single1/aHR0cHM6Ly93d3cudGVsZWdyYW0uaHIvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMDgvbXktb3hmb3JkLXllYXItbm92aS1uZXRmbGl4LWZpbG0tY292ZXIuanBn.webp"
+  },
+  {
+    "id": 2,
+    "titulo": "Continências ao Amor",
+    "subtitulo": "Elizabeth Allen Rosenbaum",
+    "ano": 2022,
+    "imagem": "https://uploads.metroimg.com/wp-content/uploads/2022/07/26172301/Continencia-ao-Amor.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "O Fabricante de Lágrimas",
+    "subtitulo": "Alessandro Genovesi",
+    "ano": 2024,
+    "imagem": "https://www.metroecuador.com.ec/resizer/v2/UYXSJYA5LZGZTLSNRASCLQ7B5A.JPG?auth=bcd46962b52ee2dc33a73a36f34ec07045ed22986311f0acf430808fbea335ed&width=1440&height=957"
+  },
+  {
+    "id": 4,
+    "titulo": "O Date Perfeito",
+    "subtitulo": "Chris Nelson",
+    "ano": 2019,
+    "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqJi-Z6swlVfNT5nrAZ-5XwTKBf2cwXPGsSkuPOvIuhnrXrmczMxmYFuOM5tDbbOFMbWtWLYsiMdTnFkgZEqo9WYjbJEMHqj6-3_rSxWFDLv4t2b348GCHIR8PuUN7WSnYVdHEL2DO3_b-/s640/00+-+O+Date+Perfeito+%2528The+Perfect+Date%252C+2019%2529.jpg"
+  }
+]

@@ -1,50 +1,49 @@
-# Welcome to your Expo app 👋
+# Meu Catálogo Pessoal de Filmes
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Descrição do Projeto
 
-## Get started
+Este é um aplicativo móvel simples, desenvolvido com React Native e Expo, que funciona como um catálogo pessoal. Ele exibe uma lista de filmes favoritos, com informações detalhadas para cada item, como título, diretor (subtítulo) e ano de lançamento. O objetivo do projeto foi aplicar e consolidar conhecimentos de:
 
-1. Install dependencies
+* Criação e estruturação de projetos Expo.
+* Componentização de tela (`CatalogoScreen.tsx`).
+* Renderização de dados a partir de um arquivo JSON.
+* Estilização e layout com Flexbox.
 
-   ```bash
-   npm install
-   ```
+## Tecnologias Utilizadas
 
-2. Start the app
+* **React Native:** Framework para a construção da interface de usuário.
+* **Expo:** Ferramenta para simplificar o desenvolvimento de aplicativos React Native.
+* **TypeScript:** Linguagem de programação para tipagem de dados.
+* **JSON:** Formato de arquivo para a fonte de dados do catálogo.
 
-   ```bash
-   npx expo start
-   ```
+## Como Executar o Projeto
 
-In the output, you'll find options to open the app in a
+Para rodar o aplicativo no seu ambiente de desenvolvimento, siga os passos abaixo:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1.  Clone este repositório para o seu computador:
+    ```bash
+    git clone [LINK-DO-SEU-REPOSITORIO]
+    ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+2.  Navegue até a pasta do projeto:
+    ```bash
+    cd meu-catalogo-filmes
+    ```
 
-## Get a fresh project
+3.  Instale as dependências:
+    ```bash
+    npm install
+    ```
 
-When you're ready, run:
+4.  Inicie o servidor de desenvolvimento:
+    ```bash
+    npx expo start
+    ```
 
-```bash
-npm run reset-project
-```
+5.  Leia o QR code com o aplicativo **Expo Go** no seu celular, ou use um emulador.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Screenshots
 
-## Learn more
+*(Seção Opcional: Adicione um screenshot ou GIF aqui para mostrar como o aplicativo ficou!)*
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+![Screenshot do aplicativo](link-para-sua-imagem.png)
